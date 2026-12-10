@@ -131,7 +131,7 @@ internal fun SchedulesRoute(navController: NavController) {
         )
         return
     }
-    val show = { next: ScheduleMode, id: String? ->
+    val show: (ScheduleMode, String?) -> Unit = { next, id ->
         mode = next
         scheduleId = id
         opened++
