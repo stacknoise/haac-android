@@ -32,6 +32,8 @@ private val DialogTopPadding = 24.dp
  * A form sheet (concept 15.7): a modal bottom sheet in Compact, a centred 560 dp dialog in Medium and Expanded.
  * [onDismiss] is called for a tap outside, back and swipe down; [content] is the same in both forms.
  */
+// TODO: move to rememberBottomSheetState (Material3 1.5+) once it can be built and tested on a device.
+@Suppress("DEPRECATION")
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HaacSheet(onDismiss: () -> Unit, content: @Composable ColumnScope.() -> Unit) {

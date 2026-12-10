@@ -14,7 +14,9 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
         pluginManager.apply("com.android.application")
         extensions.configure<ApplicationExtension> {
             namespace = moduleNamespace()
-            compileSdk = AndroidSdk.COMPILE
+            compileSdk {
+                version = release(AndroidSdk.COMPILE) { minorApiLevel = AndroidSdk.COMPILE_MINOR }
+            }
             defaultConfig {
                 applicationId = ROOT_PACKAGE
                 minSdk = AndroidSdk.MIN
