@@ -20,6 +20,7 @@ class SecretJsonTest {
         assertEquals("https://x/", json.getValue("client_id").jsonPrimitive.content)
     }
 
+    @Suppress("StringShouldBeRawString")
     @Test
     fun `quotes, backslashes and control characters are escaped`() {
         val password = "a\"b\\c\nd\te\u0001"

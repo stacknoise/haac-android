@@ -175,7 +175,7 @@ class HaSignInRepositoryTest {
         assertEquals(SignInStep.CodeRequired("f1"), step)
         server.takeRequest()
         server.takeRequest()
-        assertTrue(server.takeRequest().body!!.utf8().contains("\"multi_factor_auth_module\":\"totp\""))
+        assertTrue(server.takeRequest().body!!.utf8().contains(""""multi_factor_auth_module":"totp""""))
     }
 
     @Test
