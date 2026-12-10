@@ -1,0 +1,32 @@
+# Schichten für haac-android (Namensräume aus den Kotlin-Paketen com.stacknoise.haac.*)
+# Reihenfolge: Spezielles vor Allgemeinem; Abhängigkeiten laut Imports (gemessen) und CLAUDE.md 17.1.
+
+[[layers]]
+name = "App"
+namespaces = ["com.stacknoise.haac.app"]
+may_use = ["Feature", "Network", "Security", "Database", "Basis"]
+
+[[layers]]
+name = "Feature"
+namespaces = ["com.stacknoise.haac.feature"]
+may_use = ["Network", "Security", "Database", "Basis"]
+
+[[layers]]
+name = "Network"
+namespaces = ["com.stacknoise.haac.core.network"]
+may_use = ["Security", "Database", "Basis"]
+
+[[layers]]
+name = "Security"
+namespaces = ["com.stacknoise.haac.core.security"]
+may_use = ["Basis"]
+
+[[layers]]
+name = "Database"
+namespaces = ["com.stacknoise.haac.core.database"]
+may_use = ["Basis"]
+
+[[layers]]
+name = "Basis"
+namespaces = ["com.stacknoise.haac.core.common", "com.stacknoise.haac.core.error"]
+may_use = []
