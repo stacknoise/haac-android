@@ -9,7 +9,9 @@ class AndroidLibraryConventionPlugin : Plugin<Project> {
         pluginManager.apply("com.android.library")
         extensions.configure<LibraryExtension> {
             namespace = moduleNamespace()
-            compileSdk = AndroidSdk.COMPILE
+            compileSdk {
+                version = release(AndroidSdk.COMPILE) { minorApiLevel = AndroidSdk.COMPILE_MINOR }
+            }
             defaultConfig {
                 minSdk = AndroidSdk.MIN
             }

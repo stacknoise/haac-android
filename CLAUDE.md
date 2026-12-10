@@ -64,7 +64,7 @@ LICENSE  NOTICE        # Apache-2.0 (concept 16.2)
 
 ## Build and checks
 
-- JDK 21, Gradle via the wrapper. `compileSdk` 37, `targetSdk` 37, `minSdk` 28 are set only in `build-logic` (`AndroidSdk`).
+- JDK 21, Gradle via the wrapper. `compileSdk` 37.1, `targetSdk` 37, `minSdk` 28 are set only in `build-logic` (`AndroidSdk`).
 - A module's `build.gradle.kts` applies convention plugins (`haac.android.library`, `haac.android.feature`, …) and lists its dependencies; no Android/Kotlin settings there.
 - `./gradlew assembleDebug lint detekt test codeIndexCheck` must pass before a PR; CI also runs PMD CPD and `./gradlew -p build-logic test`.
 - `HaacTheme` (colors, Figtree, shapes of the Salbei redesign) lives in `:core:common`, package `com.stacknoise.haac.core.common.ui.theme`.

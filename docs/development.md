@@ -10,7 +10,7 @@ The companion integration lives in `stacknoise/haac-bridge` and has its own guid
 
 Requirements:
 
-- JDK 21 (the one bundled with Android Studio works) and the Android SDK (`compileSdk` 37, `targetSdk` 37, `minSdk` 28). The SDK levels are set only in `build-logic` (`AndroidSdk`), never in a module.
+- JDK 21 (the one bundled with Android Studio works) and the Android SDK (`compileSdk` 37.1, `targetSdk` 37, `minSdk` 28). The SDK levels are set only in `build-logic` (`AndroidSdk`), never in a module.
 - Android Studio, or the Gradle wrapper on the command line. The SDK path goes into `local.properties` (not committed).
 
 ```bash

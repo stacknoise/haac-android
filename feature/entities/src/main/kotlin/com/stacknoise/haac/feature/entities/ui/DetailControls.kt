@@ -136,7 +136,12 @@ private fun TemperatureRow(
     }
 }
 
-/** Two-handle slider for `target_temp_low` … `target_temp_high` (concept 8.4, flag 2). */
+/**
+ * Two-handle slider for `target_temp_low` … `target_temp_high` (concept 8.4, flag 2).
+ *
+ * Uses the deprecated overload: the SliderState overload (Material3 1.5+) is not tested on a device yet.
+ */
+@Suppress("DEPRECATION")
 @Composable
 private fun RangeRow(control: EntityControl.TargetRange, enabled: Boolean, onControl: (ControlRequest?) -> Unit) {
     Labeled(R.string.detail_range) {
@@ -153,7 +158,12 @@ private fun RangeRow(control: EntityControl.TargetRange, enabled: Boolean, onCon
     }
 }
 
-/** Slider for the target humidity (concept 8.4, flag 4). */
+/**
+ * Slider for the target humidity (concept 8.4, flag 4).
+ *
+ * Uses the deprecated overload: the SliderState overload (Material3 1.5+) is not tested on a device yet.
+ */
+@Suppress("DEPRECATION")
 @Composable
 private fun HumidityRow(control: EntityControl.Humidity, enabled: Boolean, onControl: (ControlRequest?) -> Unit) {
     Labeled(R.string.detail_humidity) {
